@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+pydantic
+ultralytics
+pyyaml
+python-dotenv
+pymongo
+Pillow
+cloudinary
